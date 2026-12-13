@@ -1,38 +1,41 @@
-# NEXTA Dev
+<div align="center">
 
-A bilingual developer command toolkit for Git and PowerShell, designed for fast searching, workflow generation, and command management.
+# NEXTA DEV
 
-**Live demo:** https://mohamed-mma.github.io/nexta-dev/
+**GIT + POWERSHELL COMMAND TOOLKIT**
 
-## Features
+[![LIVE DEMO](https://img.shields.io/badge/LIVE-DEMO-FFD93D?style=for-the-badge&labelColor=111111)](https://mohamed-mma.github.io/nexta-dev/) [![NO DEPENDENCIES](https://img.shields.io/badge/NO-DEPENDENCIES-7CC8FF?style=for-the-badge&labelColor=111111)](#)
 
-- Searchable Git and PowerShell command libraries
-- Quick Push workflow for common Git operations
-- Visual workflow builder
+</div>
+
+<table>
+<tr><td width="55%" valign="top">
+
+## ⚡ FEATURES
+
+- Searchable Git library
+- Searchable PowerShell library
+- Quick Push workflow
+- Workflow builder
 - Command generator
-- Favorites and recent command history
-- Arabic and English interface
-- Copy-to-clipboard actions
-- Responsive mobile-first layout
-- Fully static — no build step or runtime dependencies
+- Favorites and history
+- Arabic + English interface
 
-## Sections
+</td><td width="45%" valign="top">
 
-1. Hero search and quick actions
-2. Git Quick Push and Workflow Builder
-3. Git and PowerShell command library
-4. Command generator
-5. Favorites
-6. About
+## 🧰 STACK
 
-## Tech Stack
+```text
+HTML5
+CSS3
+VANILLA JS
+GITHUB PAGES
+```
 
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- GitHub Pages
+</td></tr>
+</table>
 
-## Run Locally
+## 🚀 RUN
 
 ```bash
 git clone https://github.com/mohamed-Mma/nexta-dev.git
@@ -40,26 +43,10 @@ cd nexta-dev
 python -m http.server 8080
 ```
 
-Open `http://localhost:8080` in your browser.
+Open `http://localhost:8080`.
 
-## Project Structure
+<div align="center">
 
-```text
-nexta-dev/
-├── assets/
-├── css/
-│   └── style.css
-├── js/
-│   ├── app.js
-│   ├── generator.js
-│   ├── git.js
-│   ├── i18n.js
-│   ├── main.js
-│   └── powershell.js
-├── index.html
-└── README.md
-```
+**Built by [Mohamed Mahmoud](https://github.com/mohamed-Mma)**
 
-## Author
-
-Built by [Mohamed Mahmoud](https://github.com/mohamed-Mma) under the NEXTA brand.
+</div>
