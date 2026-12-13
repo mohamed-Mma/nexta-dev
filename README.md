@@ -1,26 +1,65 @@
-# Nexta dev
+# NEXTA Dev
 
-Static site for developer commands (Git + PowerShell).
+A bilingual developer command toolkit for Git and PowerShell, designed for fast searching, workflow generation, and command management.
 
-Open `index.html` in a browser, or deploy the folder to GitHub Pages / Netlify / Vercel.
+**Live demo:** https://mohamed-mma.github.io/nexta-dev/
 
-No build step, no dependencies.
+## Features
 
-## Structure
-
-- `css/style.css` — styles
-- `js/app.js` — helpers, rendering, search, events, tabs
-- `js/git.js` — Git commands data, Quick Push, Workflow Builder
-- `js/powershell.js` — PowerShell commands
-- `js/generator.js` — Command Generator + history
-- `js/i18n.js` — Arabic / English
-- `js/main.js` — init
+- Searchable Git and PowerShell command libraries
+- Quick Push workflow for common Git operations
+- Visual workflow builder
+- Command generator
+- Favorites and recent command history
+- Arabic and English interface
+- Copy-to-clipboard actions
+- Responsive mobile-first layout
+- Fully static — no build step or runtime dependencies
 
 ## Sections
 
-1. **Hero** — Search + Quick Actions
-2. **Git Tools** — Quick Push + Workflow Builder (tabs)
-3. **Commands Library** — Git / PowerShell (switch + filters)
-4. **Command Generator**
-5. **Favorites**
-6. **About**
+1. Hero search and quick actions
+2. Git Quick Push and Workflow Builder
+3. Git and PowerShell command library
+4. Command generator
+5. Favorites
+6. About
+
+## Tech Stack
+
+- HTML5
+- CSS3
+- Vanilla JavaScript
+- GitHub Pages
+
+## Run Locally
+
+```bash
+git clone https://github.com/mohamed-Mma/nexta-dev.git
+cd nexta-dev
+python -m http.server 8080
+```
+
+Open `http://localhost:8080` in your browser.
+
+## Project Structure
+
+```text
+nexta-dev/
+├── assets/
+├── css/
+│   └── style.css
+├── js/
+│   ├── app.js
+│   ├── generator.js
+│   ├── git.js
+│   ├── i18n.js
+│   ├── main.js
+│   └── powershell.js
+├── index.html
+└── README.md
+```
+
+## Author
+
+Built by [Mohamed Mahmoud](https://github.com/mohamed-Mma) under the NEXTA brand.
